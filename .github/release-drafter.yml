@@ -6,7 +6,9 @@ categories:
       label: breaking-change
   - title: New Features 🎉
     when:
-      label: feature
+      labels:
+        - feature
+        - enhancement
   - title: Bug Fixes 🐛
     when:
       label: bug-fix
@@ -26,10 +28,12 @@ categories:
   - type: version-resolver
     semver-increment: minor
     when:
-      label: minor
+      labels:
+        - minor
+        - enhancement
   - type: version-resolver
     semver-increment: patch
-change-template: "- $TITLE @$AUTHOR (#$NUMBER)"
+change-template: "- $CHANGE_TITLE @$CHANGE_AUTHOR ($CHANGE_REFERENCE)"
 change-title-escapes: '\<*_&' # You can add # and @ to disable mentions, and add ` to disable code blocks.
 template: |
   $CHANGES
